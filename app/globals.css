@@ -53,29 +53,34 @@
     outline: 1.5px solid var(--walnut);
     outline-offset: 4px;
   }
+
+  a,
+  button {
+    touch-action: manipulation;
+  }
 }
 
 /* Fluid editorial typography helpers */
 .display-hero {
   font-family: var(--font-serif);
-  font-size: clamp(2.75rem, 6.2vw, 5.75rem);
-  line-height: 1.02;
+  font-size: clamp(2.25rem, 6.2vw, 5.75rem);
+  line-height: 1.04;
   letter-spacing: -0.02em;
   font-weight: 400;
 }
 
 .display-heading {
   font-family: var(--font-serif);
-  font-size: clamp(2.125rem, 4.2vw, 3.85rem);
-  line-height: 1.08;
+  font-size: clamp(1.85rem, 4.2vw, 3.85rem);
+  line-height: 1.1;
   letter-spacing: -0.015em;
   font-weight: 400;
 }
 
 .display-subheading {
   font-family: var(--font-serif);
-  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
-  line-height: 1.18;
+  font-size: clamp(1.375rem, 2.5vw, 2.25rem);
+  line-height: 1.2;
   letter-spacing: -0.01em;
   font-weight: 400;
 }
@@ -136,14 +141,22 @@
   transition: transform 0.45s var(--ease-editorial);
 }
 
-.editorial-link:hover::after,
 .editorial-link:focus-visible::after {
   transform: scaleX(1);
 }
 
-.editorial-link:hover svg,
 .editorial-link:focus-visible svg {
   transform: translateX(4px);
+}
+
+@media (hover: hover) {
+  .editorial-link:hover::after {
+    transform: scaleX(1);
+  }
+
+  .editorial-link:hover svg {
+    transform: translateX(4px);
+  }
 }
 
 /* Subtle architectural nav underline */
@@ -164,10 +177,15 @@
   transition: transform 0.45s var(--ease-editorial);
 }
 
-.nav-underline:hover::after,
 .nav-underline:focus-visible::after,
 .nav-underline[aria-current="page"]::after {
   transform: scaleX(1);
+}
+
+@media (hover: hover) {
+  .nav-underline:hover::after {
+    transform: scaleX(1);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

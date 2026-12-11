@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <PageTransition>
-      <section className="mx-auto max-w-[90rem] px-6 pt-36 pb-16 md:px-12 md:pt-48 md:pb-24 lg:px-16">
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-12 md:items-end">
+      <section className="mx-auto max-w-[90rem] px-5 sm:px-6 pt-28 pb-12 sm:pt-32 sm:pb-16 md:px-12 md:pt-48 md:pb-24 lg:px-16">
+        <div className="grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
             <RevealText immediate>
               <h1 className="display-hero text-foreground">
@@ -40,7 +40,7 @@ export default function ProjectsPage() {
 
       <section
         aria-label="Project archive"
-        className="mx-auto max-w-[90rem] px-6 pb-24 md:px-12 md:pb-36 lg:px-16"
+        className="mx-auto max-w-[90rem] px-5 sm:px-6 pb-16 sm:pb-24 md:px-12 md:pb-36 lg:px-16"
       >
         <ProjectGrid projects={projects} />
       </section>

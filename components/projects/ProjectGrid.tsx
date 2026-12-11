@@ -14,7 +14,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
     },
     {
       gridClass: "md:col-span-4 md:col-start-9 md:mt-20",
-      aspectClass: "aspect-[3/4]",
+      aspectClass: "aspect-[4/5] md:aspect-[3/4]",
       sizes: "(max-width: 768px) 100vw, 34vw",
     },
     {
@@ -30,7 +30,7 @@ export function ProjectGrid({ projects }: ProjectGridProps) {
   ];
 
   return (
-    <div className="grid grid-cols-1 gap-y-16 md:grid-cols-12 md:gap-x-8 md:gap-y-24">
+    <div className="grid grid-cols-1 gap-y-12 sm:gap-y-16 md:grid-cols-12 md:gap-x-8 md:gap-y-24">
       {projects.map((project, index) => {
         const slot = layoutSlots[index % layoutSlots.length];
         return (

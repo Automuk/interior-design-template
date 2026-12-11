@@ -18,8 +18,8 @@ export const metadata: Metadata = {
 export default function StudioPage() {
   return (
     <PageTransition>
-      <section className="mx-auto max-w-[90rem] px-6 pt-36 pb-20 md:px-12 md:pt-48 md:pb-28 lg:px-16">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
+      <section className="mx-auto max-w-[90rem] px-5 sm:px-6 pt-28 pb-14 sm:pt-32 sm:pb-20 md:px-12 md:pt-48 md:pb-28 lg:px-16">
+        <div className="grid grid-cols-1 gap-6 sm:gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <RevealText immediate>
               <h1 className="display-hero text-foreground">
@@ -37,7 +37,7 @@ export default function StudioPage() {
           </div>
         </div>
 
-        <div className="mt-16 md:mt-24">
+        <div className="mt-10 sm:mt-16 md:mt-24">
           <ImageReveal immediate className="relative aspect-[16/10] md:aspect-[16/9] w-full bg-surface">
             <Image
               src={studioContent.atelierImage.src}
@@ -54,9 +54,9 @@ export default function StudioPage() {
       {/* Design Principles */}
       <section
         aria-labelledby="studio-principles-heading"
-        className="border-t border-limestone/80 mx-auto max-w-[90rem] px-6 py-24 md:px-12 md:py-36 lg:px-16"
+        className="border-t border-limestone/80 mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-24 md:px-12 md:py-36 lg:px-16"
       >
-        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <RevealText>
               <h2
@@ -68,7 +68,7 @@ export default function StudioPage() {
             </RevealText>
           </div>
 
-          <div className="lg:col-span-7 lg:col-start-6 grid grid-cols-1 gap-12 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-14">
+          <div className="lg:col-span-7 lg:col-start-6 grid grid-cols-1 gap-8 sm:grid-cols-2 sm:gap-x-10 sm:gap-y-14">
             {studioContent.pillars.map((pillar, index) => (
               <div
                 key={pillar.title}
@@ -90,8 +90,8 @@ export default function StudioPage() {
 
       {/* Atmospheric second visual & practice note */}
       <section className="bg-surface/65 border-t border-limestone/80">
-        <div className="mx-auto max-w-[90rem] px-6 py-24 md:px-12 md:py-32 lg:px-16">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-24 md:px-12 md:py-32 lg:px-16">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-5">
               <ImageReveal className="relative aspect-[3/4] w-full bg-surface">
                 <Image
@@ -116,7 +116,7 @@ export default function StudioPage() {
                   {studioContent.practiceNote}
                 </p>
               </RevealText>
-              <RevealText delay={0.14} className="pt-2 flex flex-wrap gap-8">
+              <RevealText delay={0.14} className="pt-2 flex flex-wrap gap-6 sm:gap-8">
                 <TransitionLink href="/services" className="editorial-link text-foreground">
                   <span>Explore services</span>
                   <ArrowRight className="h-3.5 w-3.5 stroke-[1.5]" aria-hidden="true" />

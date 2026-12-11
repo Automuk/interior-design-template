@@ -19,7 +19,6 @@ export interface SocialLink {
 
 export interface ServiceItem {
   id: string;
-  number: string;
   title: string;
   summary: string;
   detail: string;
@@ -99,7 +98,6 @@ export const homeContent = {
     headline: "Spaces that feel like home.",
     supportingLine:
       "Thoughtfully composed residences, shaped around the art of living.",
-    scrollCue: "Scroll to explore",
     image: {
       src: "/images/hero-residence.jpg",
       alt: "Sunlit living pavilion with honed travertine flooring, limewashed plaster walls, and low-profile Belgian linen seating",
@@ -153,7 +151,6 @@ export const homeContent = {
 export const servicesList: ServiceItem[] = [
   {
     id: "residential-interior-design",
-    number: "01",
     title: "Residential Interior Design",
     summary:
       "Complete spatial direction, material palettes, architectural finishes, and atmosphere for private homes.",
@@ -168,7 +165,6 @@ export const servicesList: ServiceItem[] = [
   },
   {
     id: "full-service-design-execution",
-    number: "02",
     title: "Full-Service Design & Execution",
     summary:
       "End-to-end stewardship from early schematic studies through site coordination and final handover.",
@@ -183,7 +179,6 @@ export const servicesList: ServiceItem[] = [
   },
   {
     id: "bespoke-furniture-styling",
-    number: "03",
     title: "Bespoke Furniture & Styling",
     summary:
       "Custom-commissioned pieces, collected objects, textiles, and sculptural compositions tailored to the room.",
@@ -198,7 +193,6 @@ export const servicesList: ServiceItem[] = [
   },
   {
     id: "renovation-spatial-planning",
-    number: "04",
     title: "Renovation & Spatial Planning",
     summary:
       "Reimagining circulation, sightlines, and structural clarity within existing architectural envelopes.",
@@ -213,7 +207,6 @@ export const servicesList: ServiceItem[] = [
   },
   {
     id: "design-consultation",
-    number: "05",
     title: "Design Consultation",
     summary:
       "Focused advisory sessions for pre-acquisition evaluations, material direction, or architectural review.",

@@ -72,26 +72,14 @@ export function HeroSection() {
         className="pointer-events-none absolute inset-0 bg-gradient-to-b from-foreground/45 via-foreground/15 to-foreground/70"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-[90rem] px-6 pb-12 pt-32 md:px-12 md:pb-16 lg:px-16 lg:pb-20">
-        <div
-          ref={textRef}
-          className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between"
-        >
-          <div className="max-w-3xl space-y-5">
-            <h1 className="display-hero text-background">
-              {homeContent.hero.headline}
-            </h1>
-            <p className="editorial-body max-w-lg text-background/90">
-              {homeContent.hero.supportingLine}
-            </p>
-          </div>
-
-          <div className="flex items-center gap-3 pt-4 md:pb-2">
-            <span className="h-8 w-px bg-background/60" aria-hidden="true" />
-            <span className="text-[11px] tracking-[0.22em] uppercase text-background/85">
-              {homeContent.hero.scrollCue}
-            </span>
-          </div>
+      <div className="relative z-10 mx-auto w-full max-w-[90rem] px-5 sm:px-6 pb-10 pt-24 sm:pb-12 sm:pt-32 md:px-12 md:pb-16 lg:px-16 lg:pb-20">
+        <div ref={textRef} className="max-w-3xl space-y-4 sm:space-y-5">
+          <h1 className="display-hero text-background">
+            {homeContent.hero.headline}
+          </h1>
+          <p className="editorial-body max-w-lg text-background/90">
+            {homeContent.hero.supportingLine}
+          </p>
         </div>
       </div>
     </section>

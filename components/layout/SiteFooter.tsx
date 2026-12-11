@@ -11,12 +11,12 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-limestone bg-background text-foreground">
-      <div className="mx-auto max-w-[90rem] px-6 md:px-12 lg:px-16 pt-16 pb-12 md:pt-24 md:pb-16">
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-12 md:gap-8">
-          <div className="md:col-span-5 space-y-5">
+      <div className="mx-auto max-w-[90rem] px-5 sm:px-6 md:px-12 lg:px-16 pt-14 pb-10 md:pt-24 md:pb-16">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
+          <div className="md:col-span-5 space-y-4 md:space-y-5">
             <TransitionLink
               href="/"
-              className="inline-block font-serif text-xl tracking-[0.22em] uppercase"
+              className="inline-block font-serif text-lg sm:text-xl tracking-[0.2em] sm:tracking-[0.22em] uppercase"
             >
               {siteConfig.studioName}
             </TransitionLink>
@@ -25,13 +25,13 @@ export function SiteFooter() {
             </p>
           </div>
 
-          <div className="md:col-span-3 space-y-4">
+          <div className="md:col-span-3 space-y-3 md:space-y-4">
             <p className="meta-label text-walnut">Navigation</p>
-            <ul className="space-y-3">
+            <ul className="space-y-1.5 md:space-y-3">
               <li>
                 <TransitionLink
                   href="/"
-                  className="nav-underline inline-block pb-0.5 text-sm text-foreground transition-colors duration-300 hover:text-walnut"
+                  className="nav-underline inline-block py-1.5 md:py-0.5 text-sm text-foreground transition-colors duration-300 hover:text-walnut"
                 >
                   Home
                 </TransitionLink>
@@ -40,7 +40,7 @@ export function SiteFooter() {
                 <li key={item.href}>
                   <TransitionLink
                     href={item.href}
-                    className="nav-underline inline-block pb-0.5 text-sm text-foreground transition-colors duration-300 hover:text-walnut"
+                    className="nav-underline inline-block py-1.5 md:py-0.5 text-sm text-foreground transition-colors duration-300 hover:text-walnut"
                   >
                     {item.label}
                   </TransitionLink>
@@ -109,7 +109,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col gap-3 border-t border-limestone/70 pt-8 text-xs text-walnut sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-12 md:mt-16 flex flex-col gap-3 border-t border-limestone/70 pt-8 text-xs text-walnut sm:flex-row sm:items-center sm:justify-between">
           <p>
             &copy; {siteConfig.copyrightYear} {siteConfig.studioName}. Placeholder studio identity.
           </p>

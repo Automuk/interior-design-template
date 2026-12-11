@@ -7,9 +7,9 @@ export function ContactSection() {
   return (
     <section
       aria-labelledby="contact-invitation-heading"
-      className="mx-auto max-w-[90rem] px-6 py-28 md:px-12 md:py-40 lg:px-16"
+      className="mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-24 md:px-12 md:py-40 lg:px-16"
     >
-      <div className="mx-auto max-w-3xl text-center space-y-7">
+      <div className="mx-auto max-w-3xl text-center space-y-6 sm:space-y-7">
         <RevealText>
           <h2
             id="contact-invitation-heading"
@@ -25,7 +25,7 @@ export function ContactSection() {
           </p>
         </RevealText>
 
-        <RevealText delay={0.14} className="pt-4 flex flex-wrap items-center justify-center gap-8">
+        <RevealText delay={0.14} className="pt-3 sm:pt-4 flex flex-wrap items-center justify-center gap-5 sm:gap-8">
           <ActionLink href={homeContent.contactInvitation.ctaHref} variant="solid">
             <span>{homeContent.contactInvitation.ctaLabel}</span>
             <ArrowUpRight className="h-3.5 w-3.5 stroke-[1.5]" aria-hidden="true" />

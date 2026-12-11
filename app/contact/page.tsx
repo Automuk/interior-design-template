@@ -20,9 +20,9 @@ export default function ContactPage() {
 
   return (
     <PageTransition>
-      <section className="mx-auto max-w-[90rem] px-6 pt-36 pb-24 md:px-12 md:pt-48 md:pb-36 lg:px-16">
-        <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-5 space-y-8">
+      <section className="mx-auto max-w-[90rem] px-5 sm:px-6 pt-28 pb-16 sm:pt-32 sm:pb-24 md:px-12 md:pt-48 md:pb-36 lg:px-16">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5 space-y-6 sm:space-y-8">
             <RevealText immediate>
               <h1 className="display-hero text-foreground">
                 Let&apos;s create something meaningful.

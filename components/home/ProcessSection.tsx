@@ -7,8 +7,8 @@ export function ProcessSection() {
       aria-labelledby="process-heading"
       className="bg-surface/65 border-t border-limestone/80"
     >
-      <div className="mx-auto max-w-[90rem] px-6 py-24 md:px-12 md:py-36 lg:px-16">
-        <div className="max-w-2xl mb-16 md:mb-24">
+      <div className="mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-20 md:px-12 md:py-36 lg:px-16">
+        <div className="max-w-2xl mb-12 md:mb-24">
           <RevealText>
             <h2 id="process-heading" className="display-heading text-foreground">
               {homeContent.process.heading}
@@ -16,11 +16,11 @@ export function ProcessSection() {
           </RevealText>
         </div>
 
-        <ol className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
+        <ol className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
           {processStages.map((stage, index) => (
             <li
               key={stage.number}
-              className="border-t border-foreground/20 pt-7 space-y-4"
+              className="border-t border-foreground/20 pt-6 sm:pt-7 space-y-4"
             >
               <RevealText delay={index * 0.06}>
                 <span className="block font-serif text-3xl text-walnut font-light">

@@ -273,8 +273,8 @@ function MissingRoomSvg() {
 
 export default function NotFound() {
   return (
-    <section className="mx-auto flex min-h-[82vh] max-w-[90rem] items-center px-6 py-32 md:px-12 md:py-40 lg:px-16">
-      <div className="grid w-full grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-16">
+    <section className="mx-auto flex min-h-[82svh] max-w-[90rem] items-center px-5 sm:px-6 pt-28 pb-16 sm:py-32 md:px-12 md:py-40 lg:px-16">
+      <div className="grid w-full grid-cols-1 items-center gap-10 sm:gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-6">
           <h1 className="display-heading text-foreground max-w-xl">
             The requested space could not be found.
@@ -284,7 +284,7 @@ export default function NotFound() {
             archive. Return to the studio home or explore our selected
             architectural works.
           </p>
-          <div className="mt-10 flex flex-wrap items-center gap-8">
+          <div className="mt-8 sm:mt-10 flex flex-wrap items-center gap-6 sm:gap-8">
             <TransitionLink href="/" className="editorial-link text-foreground">
               <ArrowLeft className="h-3.5 w-3.5 stroke-[1.5]" aria-hidden="true" />
               <span>Return home</span>

@@ -38,10 +38,10 @@ export function SiteHeader() {
             : "bg-background/95 text-foreground backdrop-blur-sm border-b border-limestone/60"
         }`}
       >
-        <div className="mx-auto flex h-20 max-w-[90rem] items-center justify-between px-6 md:px-12 lg:px-16">
+        <div className="mx-auto flex h-16 md:h-20 max-w-[90rem] items-center justify-between px-5 sm:px-6 md:px-12 lg:px-16">
           <TransitionLink
             href="/"
-            className="font-serif text-lg md:text-xl tracking-[0.22em] uppercase font-normal transition-opacity duration-300 hover:opacity-75"
+            className="whitespace-nowrap font-serif text-base sm:text-lg md:text-xl tracking-[0.18em] sm:tracking-[0.22em] uppercase font-normal transition-opacity duration-300 hover:opacity-75"
           >
             {siteConfig.studioName}
           </TransitionLink>

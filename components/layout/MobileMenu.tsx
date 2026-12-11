@@ -48,13 +48,14 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           animate={{ opacity: 1 }}
           exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0 }}
           transition={{ duration: shouldReduceMotion ? 0 : 0.35, ease: [0.22, 1, 0.36, 1] }}
-          className="fixed inset-0 z-50 flex flex-col justify-between bg-background text-foreground px-6 py-6 md:hidden"
+          className="fixed inset-0 z-50 flex flex-col justify-between overflow-y-auto overscroll-contain bg-background text-foreground px-5 sm:px-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] md:hidden"
+          data-lenis-prevent
         >
-          <div className="flex h-8 items-center justify-between">
+          <div className="flex h-16 shrink-0 items-center justify-between">
             <TransitionLink
               href="/"
               onClick={onClose}
-              className="font-serif text-lg tracking-[0.22em] uppercase"
+              className="whitespace-nowrap font-serif text-base sm:text-lg tracking-[0.18em] sm:tracking-[0.22em] uppercase"
             >
               {siteConfig.studioName}
             </TransitionLink>
@@ -68,8 +69,8 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             </button>
           </div>
 
-          <nav aria-label="Mobile menu navigation" className="my-auto py-12">
-            <ul className="space-y-6">
+          <nav aria-label="Mobile menu navigation" className="my-auto py-8 sm:py-12">
+            <ul className="space-y-3 sm:space-y-5">
               {siteConfig.navigation.map((item, idx) => {
                 const isActive =
                   pathname === item.href ||
@@ -90,7 +91,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                       href={item.href}
                       onClick={onClose}
                       aria-current={isActive ? "page" : undefined}
-                      className={`block font-serif text-4xl tracking-tight transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:text-foreground hover:translate-x-2 motion-reduce:transition-none motion-reduce:hover:translate-x-0 ${
+                      className={`inline-flex min-h-[48px] items-center py-1 font-serif text-3xl sm:text-4xl tracking-tight transition-all duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:text-foreground [@media(hover:hover)]:hover:translate-x-2 motion-reduce:transition-none motion-reduce:hover:translate-x-0 ${
                         isActive ? "text-foreground" : "text-walnut"
                       }`}
                     >
@@ -102,7 +103,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             </ul>
           </nav>
 
-          <div className="border-t border-limestone pt-6 space-y-3">
+          <div className="shrink-0 border-t border-limestone pt-5 sm:pt-6 space-y-3">
             <p className="text-xs leading-relaxed text-walnut max-w-xs">
               {siteConfig.tagline}
             </p>

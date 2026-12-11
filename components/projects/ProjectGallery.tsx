@@ -15,7 +15,7 @@ export function ProjectGallery({ images }: ProjectGalleryProps) {
   };
 
   return (
-    <div className="space-y-16 md:space-y-28">
+    <div className="space-y-12 sm:space-y-16 md:space-y-28">
       {images.map((item, idx) => {
         const aspectClass = aspectMap[item.aspect] ?? "aspect-[4/3]";
 

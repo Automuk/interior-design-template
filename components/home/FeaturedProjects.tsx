@@ -16,7 +16,7 @@ export function FeaturedProjects() {
     },
     {
       gridClass: "md:col-span-4 md:col-start-9 md:mt-20",
-      aspectClass: "aspect-[3/4]",
+      aspectClass: "aspect-[4/5] md:aspect-[3/4]",
       sizes: "(max-width: 768px) 100vw, 34vw",
     },
     {
@@ -26,7 +26,7 @@ export function FeaturedProjects() {
     },
     {
       gridClass: "md:col-span-5 md:col-start-8 md:-mt-8",
-      aspectClass: "aspect-[3/4]",
+      aspectClass: "aspect-[4/5] md:aspect-[3/4]",
       sizes: "(max-width: 768px) 100vw, 42vw",
     },
   ];
@@ -34,9 +34,9 @@ export function FeaturedProjects() {
   return (
     <section
       aria-labelledby="featured-projects-heading"
-      className="border-t border-limestone/80 mx-auto max-w-[90rem] px-6 py-24 md:px-12 md:py-36 lg:px-16"
+      className="border-t border-limestone/80 mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-20 md:px-12 md:py-36 lg:px-16"
     >
-      <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between mb-16 md:mb-24">
+      <div className="flex flex-col gap-5 sm:gap-6 md:flex-row md:items-end md:justify-between mb-12 md:mb-24">
         <div className="max-w-xl">
           <RevealText>
             <h2
@@ -55,7 +55,7 @@ export function FeaturedProjects() {
         </RevealText>
       </div>
 
-      <div className="grid grid-cols-1 gap-y-16 md:grid-cols-12 md:gap-x-8 md:gap-y-20">
+      <div className="grid grid-cols-1 gap-y-12 sm:gap-y-16 md:grid-cols-12 md:gap-x-8 md:gap-y-20">
         {featured.map((project, index) => {
           const slot = layoutSlots[index] ?? layoutSlots[0];
           return (
@@ -70,7 +70,7 @@ export function FeaturedProjects() {
         })}
       </div>
 
-      <div className="mt-20 md:mt-28 flex justify-start md:justify-end">
+      <div className="mt-14 sm:mt-20 md:mt-28 flex justify-start md:justify-end">
         <TransitionLink
           href={homeContent.featuredProjects.ctaHref}
           className="editorial-link text-foreground"

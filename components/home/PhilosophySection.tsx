@@ -9,10 +9,10 @@ export function PhilosophySection() {
   return (
     <section
       aria-labelledby="philosophy-heading"
-      className="mx-auto max-w-[90rem] px-6 py-24 md:px-12 md:py-36 lg:px-16 lg:py-44"
+      className="mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-20 md:px-12 md:py-36 lg:px-16 lg:py-44"
     >
-      <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
-        <div className="lg:col-span-6 space-y-8">
+      <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-16">
+        <div className="lg:col-span-6 space-y-6 sm:space-y-8">
           <RevealText>
             <h2
               id="philosophy-heading"

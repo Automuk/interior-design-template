@@ -52,7 +52,7 @@ export function SelectField({
   useEffect(() => {
     if (!open) return;
 
-    const onPointerDown = (e: MouseEvent) => {
+    const onPointerDown = (e: PointerEvent) => {
       if (!containerRef.current?.contains(e.target as Node)) {
         setOpen(false);
       }
@@ -65,10 +65,10 @@ export function SelectField({
       }
     };
 
-    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("pointerdown", onPointerDown);
     document.addEventListener("keydown", onKeyDown);
     return () => {
-      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("pointerdown", onPointerDown);
       document.removeEventListener("keydown", onKeyDown);
     };
   }, [open]);
@@ -139,7 +139,11 @@ export function SelectField({
         onKeyDown={handleTriggerKeyDown}
         className="group flex w-full min-h-[48px] cursor-pointer items-center justify-between gap-4 border-b border-limestone bg-transparent py-3 text-left text-base transition-colors duration-300 hover:border-walnut focus:border-foreground focus:outline-none"
       >
-        <span className={selectedOption ? "text-foreground" : "text-walnut/60"}>
+        <span
+          className={`min-w-0 truncate ${
+            selectedOption ? "text-foreground" : "text-walnut/60"
+          }`}
+        >
           {selectedOption ? selectedOption.label : placeholder}
         </span>
         <ChevronDown
@@ -163,7 +167,8 @@ export function SelectField({
               duration: shouldReduceMotion ? 0 : 0.22,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className="absolute left-0 right-0 z-30 mt-1 max-h-64 overflow-y-auto border border-limestone bg-background py-1.5 shadow-sm"
+            className="absolute left-0 right-0 z-30 mt-1 max-h-60 overflow-y-auto overscroll-contain border border-limestone bg-background py-1.5 shadow-sm"
+            data-lenis-prevent
           >
             {options.map((option, idx) => {
               const isSelected = option.value === value;

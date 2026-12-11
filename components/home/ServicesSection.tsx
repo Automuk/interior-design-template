@@ -18,9 +18,9 @@ export function ServicesSection() {
   return (
     <section
       aria-labelledby="services-heading"
-      className="border-t border-limestone/80 mx-auto max-w-[90rem] px-6 py-24 md:px-12 md:py-36 lg:px-16"
+      className="border-t border-limestone/80 mx-auto max-w-[90rem] px-5 sm:px-6 py-16 sm:py-20 md:px-12 md:py-36 lg:px-16"
     >
-      <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-4 space-y-5">
           <RevealText>
             <h2 id="services-heading" className="display-heading text-foreground">
@@ -56,20 +56,17 @@ export function ServicesSection() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => toggleService(service.id)}
-                    className="group flex w-full cursor-pointer items-center justify-between gap-6 py-7 text-left transition-colors duration-300 focus-visible:outline-offset-4"
+                    className="group flex w-full cursor-pointer items-center justify-between gap-4 sm:gap-6 py-5 sm:py-7 text-left transition-colors duration-300 focus-visible:outline-offset-4"
                   >
-                    <div className="flex items-baseline gap-5 md:gap-8">
-                      <span className="text-[11px] tracking-[0.2em] text-walnut font-sans transition-colors duration-300 group-hover:text-foreground">
-                        {service.number}
-                      </span>
-                      <span className="font-serif text-2xl md:text-3xl lg:text-[2.15rem] leading-tight text-foreground transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-2 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0">
+                    <div className="min-w-0">
+                      <span className="block font-serif text-xl sm:text-2xl md:text-3xl lg:text-[2.15rem] leading-tight text-foreground transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:translate-x-2 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0">
                         {service.title}
                       </span>
                     </div>
 
                     <span
                       aria-hidden="true"
-                      className={`flex h-9 w-9 shrink-0 items-center justify-center border transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+                      className={`flex h-10 w-10 sm:h-9 sm:w-9 shrink-0 items-center justify-center border transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
                         isOpen
                           ? "border-foreground bg-foreground text-background"
                           : "border-transparent text-walnut group-hover:border-limestone group-hover:bg-surface/80 group-hover:text-foreground"
@@ -104,7 +101,7 @@ export function ServicesSection() {
                         }}
                         className="overflow-hidden"
                       >
-                        <div className="pb-8 pl-9 md:pl-12 pr-6 max-w-xl space-y-4">
+                        <div className="pb-6 sm:pb-8 pr-2 sm:pr-6 max-w-xl space-y-4">
                           <p className="editorial-body text-walnut">
                             {service.summary}
                           </p>

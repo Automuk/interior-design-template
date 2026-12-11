@@ -36,9 +36,9 @@ export function ProjectCard({
           />
         </ImageReveal>
 
-        <div className="mt-5 flex items-start justify-between gap-4">
-          <div className="space-y-1.5">
-            <h3 className="font-serif text-2xl md:text-[1.75rem] leading-tight tracking-tight text-foreground transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0">
+        <div className="mt-4 sm:mt-5 flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+          <div className="space-y-1 sm:space-y-1.5 min-w-0">
+            <h3 className="font-serif text-xl sm:text-2xl md:text-[1.75rem] leading-tight tracking-tight text-foreground transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:translate-x-1 motion-reduce:transition-none motion-reduce:group-hover:translate-x-0">
               {project.title}
             </h3>
             <p className="text-xs tracking-[0.12em] uppercase text-walnut">
@@ -47,10 +47,10 @@ export function ProjectCard({
             </p>
           </div>
 
-          <span className="nav-underline mt-1 inline-flex shrink-0 items-center gap-1.5 pb-1 text-[11px] tracking-[0.18em] uppercase text-foreground transition-opacity duration-300 group-hover:opacity-100">
+          <span className="nav-underline self-start sm:mt-1 inline-flex shrink-0 items-center gap-1.5 pb-1 text-[11px] tracking-[0.18em] uppercase text-foreground transition-opacity duration-300 group-hover:opacity-100">
             <span>View Project</span>
             <ArrowUpRight
-              className="h-3.5 w-3.5 stroke-[1.5] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
+              className="h-3.5 w-3.5 stroke-[1.5] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:translate-x-0.5 [@media(hover:hover)]:group-hover:-translate-y-0.5 motion-reduce:transition-none"
               aria-hidden="true"
             />
           </span>

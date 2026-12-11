@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   return (
     <PageTransition>
-      <section className="mx-auto max-w-[90rem] px-6 pt-36 pb-20 md:px-12 md:pt-48 md:pb-28 lg:px-16">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
+      <section className="mx-auto max-w-[90rem] px-5 sm:px-6 pt-28 pb-12 sm:pt-32 sm:pb-20 md:px-12 md:pt-48 md:pb-28 lg:px-16">
+        <div className="grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <RevealText immediate>
               <h1 className="display-hero text-foreground">
@@ -39,25 +39,22 @@ export default function ServicesPage() {
 
       <section
         aria-label="Service disciplines"
-        className="border-t border-limestone/80 mx-auto max-w-[90rem] px-6 pb-24 md:px-12 md:pb-36 lg:px-16"
+        className="border-t border-limestone/80 mx-auto max-w-[90rem] px-5 sm:px-6 pb-16 sm:pb-24 md:px-12 md:pb-36 lg:px-16"
       >
         <div className="divide-y divide-limestone">
           {servicesList.map((service) => (
             <article
               key={service.id}
               id={service.id}
-              className="scroll-mt-28 py-14 md:py-20 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-16"
+              className="scroll-mt-24 md:scroll-mt-28 py-10 sm:py-14 md:py-20 grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12 lg:gap-16"
             >
               <div className="lg:col-span-5">
-                <h2 className="font-serif text-3xl md:text-4xl leading-tight text-foreground">
-                  <span className="mr-4 text-xl text-walnut font-light">
-                    {service.number}
-                  </span>
+                <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl leading-tight text-foreground">
                   {service.title}
                 </h2>
               </div>
 
-              <div className="lg:col-span-7 space-y-7">
+              <div className="lg:col-span-7 space-y-5 sm:space-y-7">
                 <p className="font-serif text-xl md:text-2xl leading-snug text-foreground max-w-2xl">
                   {service.summary}
                 </p>

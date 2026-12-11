@@ -183,8 +183,8 @@ export function EnquiryForm() {
   };
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="space-y-10">
-      <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">
+    <form onSubmit={handleSubmit} noValidate className="space-y-8 sm:space-y-10">
+      <div className="grid grid-cols-1 gap-6 sm:gap-8 sm:grid-cols-2">
         <TextField
           id="field-name"
           name="name"
@@ -309,7 +309,11 @@ export function EnquiryForm() {
       />
 
       <div className="pt-2">
-        <ActionButton type="submit" disabled={status === "submitting"}>
+        <ActionButton
+          type="submit"
+          disabled={status === "submitting"}
+          className="w-full sm:w-auto"
+        >
           <span>
             {status === "submitting" ? "Sending enquiry" : "Submit Enquiry"}
           </span>

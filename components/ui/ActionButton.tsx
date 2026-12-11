@@ -7,13 +7,13 @@ interface ActionButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const iconMotionClasses =
-  "[&_svg]:transition-transform [&_svg]:duration-500 [&_svg]:ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:[&_svg]:translate-x-0.5 group-hover:[&_svg]:-translate-y-0.5 group-focus-visible:[&_svg]:translate-x-0.5 group-focus-visible:[&_svg]:-translate-y-0.5 motion-reduce:[&_svg]:transition-none";
+  "[&_svg]:transition-transform [&_svg]:duration-500 [&_svg]:ease-[cubic-bezier(0.22,1,0.36,1)] [@media(hover:hover)]:group-hover:[&_svg]:translate-x-0.5 [@media(hover:hover)]:group-hover:[&_svg]:-translate-y-0.5 group-focus-visible:[&_svg]:translate-x-0.5 group-focus-visible:[&_svg]:-translate-y-0.5 motion-reduce:[&_svg]:transition-none";
 
 const boxBaseClasses =
   "group relative inline-flex min-h-[48px] cursor-pointer items-center justify-center overflow-hidden border border-foreground text-[11px] tracking-[0.2em] uppercase font-medium transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] active:scale-[0.985] disabled:pointer-events-none disabled:opacity-60 motion-reduce:transition-none motion-reduce:active:scale-100";
 
 const clipOverlayClasses =
-  "pointer-events-none absolute inset-0 z-10 inline-flex items-center justify-center gap-3 px-8 py-4 [clip-path:inset(100%_0_0_0)] transition-[clip-path] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:[clip-path:inset(0%_0_0_0)] group-focus-visible:[clip-path:inset(0%_0_0_0)] group-disabled:hidden motion-reduce:transition-none";
+  "pointer-events-none absolute inset-0 z-10 hidden [@media(hover:hover)]:inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-4 [clip-path:inset(100%_0_0_0)] transition-[clip-path] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:[clip-path:inset(0%_0_0_0)] group-focus-visible:[clip-path:inset(0%_0_0_0)] group-disabled:hidden motion-reduce:transition-none";
 
 export function ActionButton({
   children,
@@ -37,7 +37,7 @@ export function ActionButton({
       {...rest}
     >
       <span
-        className={`relative z-0 inline-flex items-center justify-center gap-3 px-8 py-4 ${iconMotionClasses}`}
+        className={`relative z-0 inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-4 ${iconMotionClasses}`}
       >
         {children}
       </span>
@@ -102,7 +102,7 @@ export function ActionLink({
   const content = (
     <>
       <span
-        className={`relative z-0 inline-flex items-center justify-center gap-3 px-8 py-4 ${iconMotionClasses}`}
+        className={`relative z-0 inline-flex items-center justify-center gap-3 px-6 sm:px-8 py-4 ${iconMotionClasses}`}
       >
         {children}
       </span>
