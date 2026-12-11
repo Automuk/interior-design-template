@@ -1,26 +1,180 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F3F0E9;
+  --foreground: #24231F;
+  --muted: #A18F7B;
+  --surface: #E8E3D9;
+  --limestone: #D7CFC1;
+  --walnut: #51483E;
+
+  --header-height: 5rem;
+  --container-max: 90rem;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-limestone: var(--limestone);
+  --color-walnut: var(--walnut);
+
+  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--limestone);
+    color: var(--foreground);
+  }
+
+  /* Accessible keyboard focus treatment */
+  :focus-visible {
+    outline: 1.5px solid var(--walnut);
+    outline-offset: 4px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Fluid editorial typography helpers */
+.display-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(2.75rem, 6.2vw, 5.75rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
+.display-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2.125rem, 4.2vw, 3.85rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  font-weight: 400;
+}
+
+.display-subheading {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+.meta-label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.editorial-body {
+  font-family: var(--font-sans);
+  font-size: clamp(0.95rem, 1.05vw, 1.0625rem);
+  line-height: 1.72;
+  font-weight: 400;
+}
+
+/* Architectural editorial text link with sliding hairline & directional cue */
+.editorial-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding-bottom: 0.3rem;
+  transition: color 0.35s var(--ease-editorial), opacity 0.35s var(--ease-editorial);
+}
+
+.editorial-link::before,
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: currentColor;
+}
+
+.editorial-link::before {
+  opacity: 0.32;
+}
+
+.editorial-link::after {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.editorial-link svg {
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.editorial-link:hover::after,
+.editorial-link:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.editorial-link:hover svg,
+.editorial-link:focus-visible svg {
+  transform: translateX(4px);
+}
+
+/* Subtle architectural nav underline */
+.nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s var(--ease-editorial);
+}
+
+.nav-underline:hover::after,
+.nav-underline:focus-visible::after,
+.nav-underline[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .editorial-link,
+  .editorial-link::after,
+  .editorial-link svg,
+  .nav-underline::after {
+    transition-duration: 0.01ms !important;
+  }
 }
